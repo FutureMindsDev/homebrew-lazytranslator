@@ -1,9 +1,9 @@
 {
-  "version": "1.8.3",
-  "release_notes": "Collapsible sidebar icon rail, soft-violet scrollbars, Burmese editor cursor fix, and Step 6 Video Subtitle Studio enhancements",
-  "pub_date": "2026-11-29T13:06:25Z",
-  "macos_dmg_url": "https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.3/LazyTranslator-v1.8.3-macos-arm64.dmg",
-  "macos_dmg_sha256": "8feb242b98cbd5fe726bedc73cba307b413cdb841b729f38658c8ca2f30dccc6",
+  "version": "1.8.4",
+  "release_notes": "Update LazyBear onboarding formats illustration",
+  "pub_date": "2026-11-29T15:56:48Z",
+  "macos_dmg_url": "https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.4/LazyTranslator-v1.8.4-macos-arm64.dmg",
+  "macos_dmg_sha256": "fc34c0462729dc2ccc3fd9eb38203ba137fd3d994eff1cea085b9fb9a3b3f5de",
   "windows_exe_url": null,
   "windows_exe_sha256": null
 }

@@ -42,12 +42,12 @@
 3. Drag **`LazyTranslator.app`** into the **`Applications`** folder shortcut.
 4. Launch **LazyTranslator** from **Applications** or Spotlight.
 
-**Version-pinned direct link:** [LazyTranslator-v1.8.3-macos-arm64.dmg](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.3/LazyTranslator-v1.8.3-macos-arm64.dmg) · SHA-256 `8feb242b98cbd5fe726bedc73cba307b413cdb841b729f38658c8ca2f30dccc6`
+**Version-pinned direct link:** [LazyTranslator-v1.8.4-macos-arm64.dmg](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.4/LazyTranslator-v1.8.4-macos-arm64.dmg) · SHA-256 `fc34c0462729dc2ccc3fd9eb38203ba137fd3d994eff1cea085b9fb9a3b3f5de`
 
 Verify the checksum after downloading:
 
 ```bash
-shasum -a 256 ~/Downloads/LazyTranslator-v1.8.3-macos-arm64.dmg
+shasum -a 256 ~/Downloads/LazyTranslator-v1.8.4-macos-arm64.dmg
 ```
 
 <p align="center">
@@ -127,11 +127,12 @@ LazyTranslator **never** checks for updates in the background. You are always in
 
 ## 🏷️ Versions, Tags & Downloads
 
-Current release: **v1.8.3** — *Collapsible sidebar icon rail, soft-violet scrollbars, Burmese editor cursor fix, and Step 6 Video Subtitle Studio enhancements*.
+Current release: **v1.8.4** — *Updated LazyBear onboarding formats illustration (`IMG-03`)*.
 
 | Version | Released | Download |
 | :--- | :--- | :--- |
-| **v1.8.3** (latest) | 2026-11-29 | [.dmg](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.3/LazyTranslator-v1.8.3-macos-arm64.dmg) |
+| **v1.8.4** (latest) | 2026-11-29 | [.dmg](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.8.4/LazyTranslator-v1.8.4-macos-arm64.dmg) |
+| v1.8.3 | 2026-11-29 | [Release notes](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/tag/v1.8.3) |
 | v1.6.0 | 2026-11-29 | [Release notes](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/tag/v1.6.0) |
 | v1.5.1 | 2026-11-28 | [Release notes](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/tag/v1.5.1) |
 | v1.5.0 | 2026-11-27 | [Release notes](https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/tag/v1.5.0) |
