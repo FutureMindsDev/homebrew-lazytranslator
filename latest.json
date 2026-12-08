@@ -1,9 +1,9 @@
 {
-  "version": "1.9.2",
-  "release_notes": "YouTube Watch & Translate Studio, HTTP 403 multi-client fallback, schemeless/query URL parsing, and SQLite WAL recovery",
-  "pub_date": "2026-12-06T09:57:16Z",
-  "macos_dmg_url": "https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.9.2/LazyTranslator-v1.9.2-macos-arm64.dmg",
-  "macos_dmg_sha256": "a41c16cfbe9e2479492e42b686504cdacc48b247aeda954a63b3b4958eb0d221",
+  "version": "1.9.3",
+  "release_notes": "Improve Burmese Tesseract OCR accuracy with --psm 11 sparse text segmentation (recovers bordered tables and curved serif fonts)",
+  "pub_date": "2026-12-08T20:58:24Z",
+  "macos_dmg_url": "https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v1.9.3/LazyTranslator-v1.9.3-macos-arm64.dmg",
+  "macos_dmg_sha256": "97748b632713102b67f1f30f8f850c7b14ddf02fc39386193ee0beb19d13dd1d",
   "windows_exe_url": null,
   "windows_exe_sha256": null
 }

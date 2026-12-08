@@ -1,6 +1,6 @@
 cask "lazytranslator" do
-  version "1.9.2"
-  sha256 "a41c16cfbe9e2479492e42b686504cdacc48b247aeda954a63b3b4958eb0d221"
+  version "1.9.3"
+  sha256 "97748b632713102b67f1f30f8f850c7b14ddf02fc39386193ee0beb19d13dd1d"
 
   url "https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/download/v#{version}/LazyTranslator-v#{version}-macos-arm64.dmg",
       verified: "github.com/FutureMindsDev/homebrew-lazytranslator/"
